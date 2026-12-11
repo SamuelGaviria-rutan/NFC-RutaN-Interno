@@ -1,0 +1,8 @@
+# Keep the repository self-contained so it can be pushed without Git LFS.
+* text=auto
+
+# Preserve binary assets exactly as generated.
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.mp4 binary
